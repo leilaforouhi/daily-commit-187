@@ -1,2 +1,16 @@
-# daily-commit-187
-My one hundred and eighty-seventh daily GitHub activity repository
+def find_longest_sentence(sentences):
+    return max(sentences, key=len)
+
+
+if __name__ == "__main__":
+    sentences = [
+        "Python is useful",
+        "Daily commits improve programming skills",
+        "GitHub tracks developer progress"
+    ]
+
+    print("Sentences:")
+    for sentence in sentences:
+        print(sentence)
+
+    print(f"\nLongest sentence: {find_longest_sentence(sentences)}")
