@@ -1,4 +1,4 @@
-def find_longest_sentence(sentences):
+def find_longest_sentence(sentence):
     return max(sentences, key=len)
 
 
